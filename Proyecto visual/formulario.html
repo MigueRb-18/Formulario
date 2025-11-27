@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    
+<div class="contenedor">
+<h2>Formulario en HTML</h2>
+ 
+<form action="#" method="post"></form>
+
+<div class="campo">
+
+  <label>Nombre (text):</label>  
+<input type="text" name="Nombre" required>
+</div>
+
+ <div class="campo">
+ <label> Contraseña (password):</label>
+<input type="password" name="password" required>
+ </div>
+
+<div class="campo">
+<label> Correo (emali):</label>
+<input type="email" name="correo">
+</div>
+
+<div class="campo">
+<label> Edad (number):</label>
+<input type="number" name="edad" min="1" max="100">
+</div>
+
+<div class="campo">
+<label> Fecha de nacimiento (date):</label>
+<input type="date" name="Fecha">
+</div>
+
+<div class="campo">
+<label> Hora (time):</label>
+<input type="time" name="hora">
+</div>
+
+<div class="campo">
+<label> Color favorito (color):</label>
+<input type="color" name="color">
+</div>
+
+<div class="campo">
+ <label> Nivel de satisfaccion (range):</label>
+<input type="range" name="satisfaccion" min="1" max="10">
+</div>
+
+<div class="campo">
+<label> Intereses (checkbox):</label><br>
+<input type="checkbox" name="Intereses" value="Deporte"> Deporte<br>
+<input type="checkbox" name="Intereses" value="Musica"> Musica<br>
+<input type="checkbox" name="Intereses" value="Escritura"> Escritura<br>
+<input type="checkbox" name="Intereses" value="Lectura"> Lectura<br>
+</div>
+
+<div class="campo">
+<label> Género (radio):</label>
+    <input type="radio" name="genero" value="masculino">Masculino
+    <input type="radio" name="genero" value="femenino">Femenino
+</div>
+
+<div class="campo">
+<label> Subir un archivo (file):</label>
+<input type="file" name="archivo">
+</div>
+
+<div class="campo">
+<label> Busqueda (search):</label>
+<input type="search" name="Busqueda">
+</div>
+
+<div class="campo">
+<label> Tu sitio web (URL):</label>
+<input type="url" name="website">
+</div>
+
+<div class="campo">
+<label> Telefono (tel):</label>
+<input type="tel" name="telefono">
+</div>
+
+<div class="campo">
+<input type="hidden" name="id_usuario" value="12345">
+</div>
+
+<div class="campo">
+<label> Comentarios (textarea):</label>
+<textarea name="Comentarios" rows="4"></textarea>
+</div>
+
+<div class="campo">
+<label> Pais (select):</label>
+<select name="Pais">
+<option value="Colombia">Colombia</option>
+<option value="Mexico">Mexico</option>
+<option value="Chile">Chile</option>
+<option value="U.S.A">U.S.A</option>
+</select>
+</div>
+
+<div class="campo">
+<input type="submit" value="Enviar">
+<input type="reset" value="Reiniciar">
+</div>
+
+</form>
+</div>
+
+</body>
+</html>
+
+    <meta charset="UTF-8">
+    <title>Formulario Completo</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            padding: 20px;
+        }
+        .contenedor {
+            width: 450px;
+            margin: auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+        h2 {
+            text-align: center;
+        }
+        .campo {
+            margin-bottom: 15px;
+        }
+        label {
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+        input[type="checkbox"],
+        input[type="radio"] {
+            width: auto;
+        }
+    </style>
+</head>
+<body>
+
+</body>
+</html>
